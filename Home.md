@@ -3,7 +3,7 @@
 ## Scope
 
 ### Background of Project
-This hobby project is really just a big shower thought (I had while I was on the toilet without my phone) that went too far a few years ago, but was a good opportunity to both de-rust the brain and learn whichever programming language looked fun.
+This hobby project is really just a big shower thought (I had while I was on the toilet without my phone) that went too far a few years ago, but was a good opportunity to both de-rust the brain and learn whichever programming language looked fun (I'm quite the noob at programming; master google, sensei documentation and mr stackoverflow are my good friends).
 
 There is not really a specific reason why anyone would try to find a way to visit every Bus Stop in Singapore, especially since that there are 5082 stops (according to the official API, and ignoring repeated visits which increases stop count). Consider this:
 
