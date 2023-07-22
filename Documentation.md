@@ -14,6 +14,14 @@ Classes:
 ### headers
 As per API documentation instructions
 
+To insert your own Account Key
+
+```python
+headers = {'AccountKey' : '',
+           'accept' : 'application/json'  
+          }
+```
+
 ### generate_BusArrivalData_returnsBusServiceID(BusStopCode):
 
 ```python
